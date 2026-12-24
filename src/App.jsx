@@ -4,6 +4,8 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Skills from './components/Skills'
 import Contact from './components/Contact'
+import Spotlight from './components/Spotlight'
+import MeshBackground from './components/MeshBackground'
 import { profile, contact } from './data'
 
 export default function App() {
@@ -14,7 +16,9 @@ export default function App() {
   }, [dark])
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <div className="relative isolate min-h-screen bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <MeshBackground />
+      <Spotlight />
       <Navbar dark={dark} toggleTheme={() => setDark(!dark)} />
       <main>
         <Hero />
