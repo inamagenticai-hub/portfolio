@@ -6,7 +6,7 @@ import Skills from './components/Skills'
 import Contact from './components/Contact'
 import Spotlight from './components/Spotlight'
 import MeshBackground from './components/MeshBackground'
-import { profile, contact } from './data'
+import { profile, contact, cv } from './data'
 
 export default function App() {
   const [dark, setDark] = useState(true)
@@ -32,12 +32,15 @@ export default function App() {
           <p className="text-sm text-slate-500">
             © {new Date().getFullYear()} {profile.name}. All rights reserved.
           </p>
-          <div className="flex gap-5 text-sm font-medium">
+          <div className="flex flex-wrap justify-center gap-5 text-sm font-medium">
             <a href={contact.github} target="_blank" rel="noreferrer" className="text-slate-600 hover:text-indigo-500 dark:text-slate-400">
               GitHub
             </a>
             <a href={contact.linkedin} target="_blank" rel="noreferrer" className="text-slate-600 hover:text-indigo-500 dark:text-slate-400">
               LinkedIn
+            </a>
+            <a href={cv.file} download={cv.downloadName} className="text-slate-600 hover:text-indigo-500 dark:text-slate-400">
+              Download CV
             </a>
             <a href="#home" className="text-slate-600 hover:text-indigo-500 dark:text-slate-400">
               Back to top

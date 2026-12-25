@@ -1,4 +1,4 @@
-import { profile, contact } from '../data'
+import { profile, contact, cv } from '../data'
 import TypingRoles from './TypingRoles'
 import AnimatedName from './AnimatedName'
 import Reveal from './Reveal'
@@ -39,6 +39,14 @@ function MailIcon() {
     <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m3 7 9 6 9-6" />
+    </svg>
+  )
+}
+
+function DownloadIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M12 3v12M7 11l5 5 5-5M5 21h14" />
     </svg>
   )
 }
@@ -114,7 +122,7 @@ export default function Hero() {
             <div className="text-center md:text-left">
               <span className="inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-4 py-1.5 text-sm font-medium text-indigo-500 sm:text-base">
                 <span className="wave" aria-hidden="true">👋</span>
-                Hi, I'm
+                Hi, Hello! I'm
               </span>
 
               <h1 className="name-glow mt-5 text-5xl font-extrabold tracking-tight sm:text-6xl lg:text-7xl">
@@ -156,6 +164,14 @@ export default function Hero() {
                   <span className="transition group-hover:translate-x-1">
                     <ArrowIcon />
                   </span>
+                </a>
+                <a
+                  href={cv.file}
+                  download={cv.downloadName}
+                  className="group inline-flex items-center gap-2 rounded-lg border border-indigo-500/50 bg-indigo-500/10 px-6 py-3 font-medium text-indigo-500 transition hover:-translate-y-0.5 hover:bg-indigo-500/20"
+                >
+                  <DownloadIcon />
+                  Download CV
                 </a>
                 <a
                   href="#contact"

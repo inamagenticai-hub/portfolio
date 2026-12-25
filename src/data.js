@@ -44,6 +44,11 @@ export const about = {
   closing: "Let's build something intelligent together.",
 }
 
+export const cv = {
+  file: '/Muhammad_Inam_CV.pdf',
+  downloadName: 'Muhammad_Inam_CV.pdf',
+}
+
 export const skills = {
   title: 'My Skills',
   subtitle: 'Technologies I Use to Build Intelligent Solutions',

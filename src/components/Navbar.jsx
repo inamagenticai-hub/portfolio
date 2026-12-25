@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { profile } from '../data'
+import { profile, cv } from '../data'
 
 const links = [
   { href: '#home', label: 'Home' },
@@ -7,6 +7,15 @@ const links = [
   { href: '#skills', label: 'Skills' },
   { href: '#contact', label: 'Contact' },
 ]
+
+function FileIcon() {
+  return (
+    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z" />
+      <path d="M14 3v5h5M9 13h6M9 17h4" />
+    </svg>
+  )
+}
 
 export default function Navbar({ dark, toggleTheme }) {
   const [open, setOpen] = useState(false)
@@ -34,6 +43,16 @@ export default function Navbar({ dark, toggleTheme }) {
               </li>
             ))}
           </ul>
+
+          <a
+            href={cv.file}
+            target="_blank"
+            rel="noreferrer"
+            className="hidden items-center gap-2 rounded-lg bg-linear-to-r from-indigo-500 to-cyan-500 px-4 py-1.5 text-sm font-medium text-white shadow-md shadow-indigo-500/25 transition hover:-translate-y-0.5 md:inline-flex"
+          >
+            <FileIcon />
+            View CV
+          </a>
 
           <button
             onClick={toggleTheme}
@@ -69,6 +88,18 @@ export default function Navbar({ dark, toggleTheme }) {
               </a>
             </li>
           ))}
+          <li>
+            <a
+              href={cv.file}
+              target="_blank"
+              rel="noreferrer"
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 rounded-lg px-4 py-3 font-medium text-indigo-500 hover:bg-indigo-500/10"
+            >
+              <FileIcon />
+              View CV
+            </a>
+          </li>
         </ul>
       )}
     </header>
