@@ -113,9 +113,9 @@ export const contact = {
     "Whether you have a project in mind, want to collaborate on AI solutions, or simply want to talk about AI Agents, Machine Learning, and Automation, I'd love to hear from you.",
     "Feel free to reach out through any of the platforms below. Let's connect, collaborate, and create something impactful together!",
   ],
-  email: 'muhammadinam247@gmail.com',
-    web3formsKey: 'd7b1be77-42b0-46b9-acad-aadf1d017902',
-  github: 'https://github.com/engineer-muhammadinam',
-  linkedin: 'https://www.linkedin.com/in/muhammad-inam-59a505439',
+  email: 'inamagenticai@gmail.com',
+    web3formsKey: '72c043eb-1680-4492-9d01-33790d88d229',
+  github: 'https://github.com/inamagenticai-hub',
+  linkedin: 'https://www.linkedin.com/in/muhammad-inam-4442a8414/',
   closing: "Let's turn great ideas into intelligent solutions.",
 }
