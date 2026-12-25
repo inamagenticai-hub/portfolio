@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://my-portfolio-zeta-six-74.vercel.app/sitemap.xml
+Sitemap: https://muhammad-inam.vercel.app/sitemap.xml
